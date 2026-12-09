@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Felipe+Gusmão+%F0%9F%91%8B;Data+Analyst+%7C+Web+Developer;Turning+data+into+insights+%F0%9F%93%8A;Based+in+Sabadell%2C+Barcelona+%F0%9F%87%AA%F0%9F%87%B8;Always+learning+something+new+%F0%9F%93%9A)](https://github.com/felipeocgusmao)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Felipe+Gusmão+%F0%9F%91%8B;Data+Analyst+%7C+Web+Developer;Turning+data+into+insights+%F0%9F%93%8A;Based+in+Vila+Nova+de+Famalic%C3%A3o%2C+Portugal+%F0%9F%87%B5%F0%9F%87%B9;Always+learning+something+new+%F0%9F%93%9A)](https://github.com/felipeocgusmao)
 
 </div>
 
@@ -18,9 +18,9 @@
 felipe = {
     "name":     "Felipe Oliveira Cesar Gusmão",
     "role":     "Data Analyst & Web Developer",
-    "origin":   "Brazil 🇧🇷 → Barcelona 🇪🇸",
-    "learning": ["Python", "SQL", "Power BI", "Machine Learning", "TypeScript"],
-    "building": ["ponto-glass-next", "epi-monitor-app", "projeto-match-candidatos"],
+    "origin":   "Brazil 🇧🇷 → Portugal 🇵🇹",
+    "learning": ["Python", "SQL", "Power BI", "Machine Learning", "TypeScript", "Cybersecurity"],
+    "building": ["sentinela", "project_001", "ponto-glass-next"],
     "goal":     "Become a solid Data Analyst with a strong dev background",
     "hobbies":  ["Music 🎵", "Traveling ✈️", "Coding 💻"],
 }
@@ -89,10 +89,9 @@ felipe = {
 
 ## 📍 Currently
 
-- 🔨 Building **ponto-glass-next** — full-stack time tracking app with Next.js & TypeScript
-- 🤖 Automating workflows with **epi-monitor-app** — Python & Linear integrations
-- 📊 Deepening skills in **Data Analysis** — SQL, Power BI, Python, Machine Learning
-- 🎯 Goal: become a solid **Data Analyst** with a strong development background
+- 🔨 Building **Sentinela Pocket** — assistente pessoal em HTML/CSS/JS + Supabase, com mapa, notificações, modo offline e voz
+- 🔨 Building **project_001** — landing page da terapeuta Maze Gusmão, no ar
+- 📊 Deepening skills in **Data Analysis** — SQL, Power BI, Python, Machine Learning, a caminho da cibersegurança
 
 ---
 
